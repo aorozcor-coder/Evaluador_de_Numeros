@@ -10,6 +10,7 @@ public class EvaluadorCli {
         System.out.println(EvaluadorNumeros.parimpar(numero));
         System.out.println(EvaluadorNumeros.evaluarPositivoNegativo(numero));
         System.out.println(EvaluadorNumeros.evaluarMultiplo(numero));
+        System.out.println(EvaluadorNumeros.EvaluarRango(numero));
         scanner.close();
     }
 }
