@@ -1,12 +1,19 @@
-
 public class EvaluadorNumeros {
-    public static String parimpar(int numero) {
+    // Cada integrante agrega su método
 
-        if (numero % 2 == 0) {
-            System.out.println("El número es par");
-        } else {
-            System.out.println("El número es impar");
+        public static String parimpar(int numero) {
+            if (numero % 2 == 0) {
+                System.out.println("El número es par");
+            } else {
+                System.out.println("El número es impar");
+            }
+            return "";
         }
-        return "";
+
+        public static String evaluarPositivoNegativo(int numero) {
+            if (numero > 0) return numero + " es positivo";
+            else if (numero < 0) return numero + " es negativo";
+            else return "El numero es cero";
+        }
     }
-}
+
