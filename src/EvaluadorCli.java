@@ -7,6 +7,7 @@ public class EvaluadorCli {
         int numero = scanner.nextInt();
 
         // Cada integrante agrega su llamada aquí
+        System.out.println(EvaluadorNumeros.parimpar(numero));
         System.out.println(EvaluadorNumeros.evaluarPositivoNegativo(numero));
         scanner.close();
     }
