@@ -76,18 +76,8 @@ git clone https://github.com/aorozcor-coder/Evaluador-de-numeros.git
 Ingresa un numero: 4
 El número es par
 4 es positivo
-Los primeros 10 múltiplo de 4 son:
-4 x 1 = 4
-4 x 2 = 8
-4 x 3 = 12
-4 x 4 = 16
-4 x 5 = 20
-4 x 6 = 24
-4 x 7 = 28
-4 x 8 = 32
-4 x 9 = 36
-4 x 10 = 40
-El numero esta entre 0 y 10
+4 es múltiplo de 2
+Rango: bajo (0-10)
 ```
 
 ---
